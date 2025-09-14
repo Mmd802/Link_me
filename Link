@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لینک‌های من</title>
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      text-align: center;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 50px;
+    }
+    h1 {
+      margin-bottom: 30px;
+    }
+    .btn {
+      display: block;
+      width: 200px;
+      margin: 15px auto;
+      padding: 15px;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 18px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h1>صفحه لینک‌های من</h1>
+
+  <a href="https://youtube.com/@k1123-h?si=2lc2gba4QGMy5KkY" class="btn" target="_blank">کانال یوتیوب</a>
+  <a href="https://www.instagram.com/k1cod_m?igsh=MTB4bmw2cjJ5cGk5MQ==" class="btn" target="_blank">اکانت اینستاگرام</a>
+  <a href="https://t.me/k1cod" class="btn" target="_blank">کانال تلگرام</a>
+
+</body>
+</html>
